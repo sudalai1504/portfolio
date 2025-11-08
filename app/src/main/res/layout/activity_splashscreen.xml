@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background"
+    android:padding="16dp"
+    tools:context=".splashscreen">
+
+    <!-- App Name/Logo -->
+
+    <!-- Social Icons Row -->
+    <LinearLayout
+        android:id="@+id/socialIcons"
+        android:layout_width="191dp"
+        android:layout_height="59dp"
+        android:layout_marginTop="56dp"
+        android:layout_marginRight="20dp"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:layout_width="35dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="12dp"
+            android:background="?android:selectableItemBackgroundBorderless"
+            android:src="@drawable/linkedlins" />
+
+        <ImageView
+            android:layout_width="33dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="12dp"
+            android:background="?android:selectableItemBackgroundBorderless"
+            android:src="@drawable/gitss" />
+
+        <ImageView
+            android:layout_width="28dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="12dp"
+            android:background="?android:selectableItemBackgroundBorderless"
+            android:src="@drawable/mail" />
+
+        <ImageView
+            android:layout_width="28dp"
+            android:layout_height="match_parent"
+            android:background="?android:selectableItemBackgroundBorderless"
+            android:src="@drawable/whatapp" />
+
+    </LinearLayout>
+
+    <!-- Hi, I am text -->
+    <TextView
+        android:id="@+id/hiText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Hi, I am"
+        android:textColor="@android:color/white"
+        android:textSize="28sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintVertical_bias="0.35" />
+
+    <!-- Name -->
+    <TextView
+        android:id="@+id/nameText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="8dp"
+        android:lineSpacingExtra="2dp"
+        android:text="SUDALAI\nRAJA.C"
+        android:textColor="#08E3FB"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toStartOf="@id/profileImage"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/hiText" />
+
+    <!-- Description -->
+    <TextView
+        android:id="@+id/descriptionText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:layout_marginEnd="8dp"
+        android:alpha="0.9"
+        android:text="Android Developer - Kotlin, Java &amp; XML\nBuilding amazing mobile applications with\nJetpack Compose &amp; Material Design 📱"
+        android:textColor="@android:color/white"
+        android:textSize="14sp"
+        android:lineSpacingExtra="2dp"
+        app:layout_constraintEnd_toStartOf="@id/profileImage"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/nameText" />
+
+    <!-- Hire Me Button -->
+    <Button
+        android:id="@+id/lets"
+        android:layout_width="120dp"
+        android:layout_height="50dp"
+        android:backgroundTint="#55753A"
+        android:text="HIRE ME"
+        android:textColor="@android:color/white"
+        android:textSize="12sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/descriptionText"
+        android:layout_marginTop="16dp" />
+
+    <!-- Profile Image -->
+    <de.hdodenhof.circleimageview.CircleImageView
+        android:id="@+id/profileImage"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/rround"
+        app:layout_constraintWidth_percent="0.35"
+        app:layout_constraintDimensionRatio="1:1"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintVertical_bias="0.4"
+        android:layout_marginEnd="8dp" />
+
+    <!-- Bottom Social Icons -->
+
+</androidx.constraintlayout.widget.ConstraintLayout>

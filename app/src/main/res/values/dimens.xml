@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Default dimensions -->
+    <dimen name="card_padding">20dp</dimen>
+    <dimen name="section_margin">24dp</dimen>
+    <dimen name="stat_item_margin">12dp</dimen>
+    <dimen name="icon_size">24dp</dimen>
+    <dimen name="icon_margin">12dp</dimen>
+    <dimen name="recyclerview_margin">8dp</dimen>
+    <dimen name="recyclerview_height">80dp</dimen>
+    <dimen name="button_height">48dp</dimen>
+
+    <!-- Text sizes -->
+    <dimen name="body_text_size">14sp</dimen>
+    <dimen name="title_text_size">20sp</dimen>
+    <dimen name="stat_text_size">14sp</dimen>
+    <dimen name="button_text_size">12sp</dimen>
+
+
+
+
+</resources>
